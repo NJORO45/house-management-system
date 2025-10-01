@@ -1,5 +1,6 @@
 # house-management-system
 This is a system that  manages rentals for the owner
+js, PHP, MYSQL, bootstrap, JQUERY
 # features
 # admin/staff
  -add tenants
