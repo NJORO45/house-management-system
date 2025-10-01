@@ -1,0 +1,232 @@
+.ovelap {
+    width: 100%; 
+    height: 100vh;
+    background-color: rgba(228, 207, 207, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1200;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease;
+}
+.ovelap.active {
+    opacity: 1;
+    visibility: visible;
+    
+}
+#alert-containerthis{
+    display: none;
+    position: fixed; 
+    z-index: 2000;
+    width: 100%;
+}
+.leftsidebar {
+    min-width: 250px;
+    max-width: 250px;
+    height: 100%;
+    min-height: 100vh;
+    max-height:100vh;
+    background: #7386D5;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    transition: left 0.3s ease;
+    z-index: 1200;
+    scroll-behavior: smooth;
+    overflow-y: auto; /* Enable vertical scrolling */
+    background-clip: padding-box;
+}
+.leftsidebar.active {
+    left: 0;
+}
+
+.leftsidebar-header {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.leftsidebar-header h2{
+    font-size: 20px;;
+}
+.leftsidebar-header i{
+    color: #1d1919;
+    padding-left: 10px;
+    font-size: 30px;
+    margin: 15px;
+    cursor: pointer;
+}
+.leftsidebar ul .components {
+    padding: 20px 0;
+}
+
+.leftsidebar ul li a {
+    padding: 20px;
+    color: #fff;
+    display: block;
+    width: 100%;
+    text-decoration: none;
+}
+.leftsidebar ul li a:hover {
+    background-color: #fff;
+    color: #7386D5;
+}
+.leftsidebar ul li a i {
+    margin-right: 15px;
+    font-size: 25px;
+}
+.container-fluid {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+}
+.hamburger {
+    cursor: pointer;
+}
+.card-container i{
+    font-size: 40px;
+    margin-right: 10px;
+}
+.card-container div span:nth-child(2){
+    color: red;
+
+}
+.table-responsive {
+    max-height:300px;
+}
+.addTenants{
+    cursor: pointer;
+}
+.dropdown-item {
+    cursor: pointer;
+}
+@media (max-width:320px){
+    .smallTt{
+        font-size: 10px;
+    }
+}
+
+.dropdown-container {
+    width: auto;
+    position: relative;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* The selected item display */
+  .dropdown-selected {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+  }
+  .dropdown-selected i{
+      margin-left: 15px;
+  }
+  /* Dropdown list hidden by default */
+  .dropdown-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    z-index: 10;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+  
+  /* Dropdown items */
+  .dropdown-item {
+    padding: 10px;
+    color: #333;
+    cursor: pointer;
+  }
+  
+  /* Highlight the item on hover */
+  .dropdown-item:hover {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  /* When the dropdown is open, show the list */
+  .dropdown-container.open .dropdown-list {
+    display: block;
+  }
+
+  .searchque{
+    width: 100%; 
+    height:auto;
+    background-color: #f9f9f9;
+     padding: 10px;
+     display:flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+     gap: 30px;
+  }
+  .searchque .selectdiv.open .dropdownn{
+    display: block;
+  }
+  .searchque .selectdiv{
+    width:auto;
+    height: auto;
+    position: relative;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+
+  }
+  .searchque .selectdiv .holder{
+    padding: 5px 10px 5px 10px;
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    justify-content: center;
+    align-items: center;
+  }
+  .searchque .selectdiv .holder i{
+    font-size: 15px;
+    margin-left: 5px;
+    margin-top: 2px;
+  }
+  
+  .searchque .selectdiv .dropdownn{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    z-index: 10;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+  .searchque .selectdiv .dropdownn li{
+    padding: 10px;
+    margin-right: 0px;
+  }
+  .searchque .selectdiv .dropdownn li:hover{
+    background-color: #007bff;
+    color: white;
+  }
+  .searchque i{
+    font-size: 20px;
+  }
+  .searchque i:hover{
+    cursor: pointer;
+    font-size: 25px;
+  }
